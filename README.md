@@ -1,1 +1,1 @@
-# shizucam.github.io
+# github.io
